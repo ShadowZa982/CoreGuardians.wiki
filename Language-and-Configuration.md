@@ -19,7 +19,7 @@ You can edit the files directly to customize messages.
 
 Currently, the plugin supports two languages: Vietnamese (vi) and English (en).
 
-###2. Command Blacklist Configuration
+### 2. Command Blacklist Configuration
 To view the list of restricted commands for members, use:
 ```
 /blacklistcmd
