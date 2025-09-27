@@ -1,6 +1,6 @@
 # CoreGuardian – Protect Your Server with Confidence
 
-<img width="512" height="512" center alt="core" src="https://github.com/user-attachments/assets/245ec0f9-1949-4b93-8359-72145dd54672" />
+<img width="512" height="512" alt="core" src="https://github.com/user-attachments/assets/245ec0f9-1949-4b93-8359-72145dd54672" />
 
 
 **CoreGuardian** is a lightweight yet powerful plugin designed to help protect your Minecraft server from disruptive players and malicious attacks. While no plugin can guarantee 100% protection, CoreGuardian provides a strong first line of defense and useful tools to keep your community safe.
