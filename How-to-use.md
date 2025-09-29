@@ -4,6 +4,8 @@
 Download the plugin from the [Spigot website](https://www.spigotmc.org/resources/coreguardian.129096/) or [GitHub](https://github.com/ShadowZa982/CoreGuardians).  
 Install it on your server and start the server.
 
+_**Before using, you must make sure to delete the server's default ops.yml file, otherwise the plugin will notify you to check spawn op.**_
+
 ## 2. Check Available Commands
 After the server starts, log in to the server console and run:
 
